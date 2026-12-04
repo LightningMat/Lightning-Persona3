@@ -12,114 +12,114 @@ const colors = ["fill-button-1", "fill-button-2", "fill-button-3"];
 
 const options = [
   {
-    name: "PROJECT",
-    description: "View Featured Works & Projects",
-    rotation: -20,
-    zIndex: 1,
-    offsetX: -40,
-    offsetY: 25,
-    fontSize: "5.15rem",
-    bannerScaleX: 1.07,
-    bannerScaleY: 3.35,
-    tag: "PORTFOLIO WORKS",
-    summary: "Featured applications, interactive web systems & creative experiments",
-    cards: [
+    "name": "PROJECT",
+    "description": "Explorar mis proyectos",
+    "rotation": -20,
+    "zIndex": 1,
+    "offsetX": -40,
+    "offsetY": 25,
+    "fontSize": "5.15rem",
+    "bannerScaleX": 1.07,
+    "bannerScaleY": 3.35,
+    "tag": "MIS PROYECTOS",
+    "summary": "Hardware, software y aplicaciones web",
+    "cards": [
       {
-        title: "Persona 3 Reload Pause Menu",
-        desc: "Pixel-perfect vanilla recreation with SVG color-inversion, Web Audio SFX, and video backdrops."
+        "title": "YakuToring",
+        "desc": "Plataforma colaborativa de monitoreo acuático."
       },
       {
-        title: "Persona 5 Style Portfolio",
-        desc: "Signature comic-book high-contrast red & black interactive developer showcase."
+        "title": "AlInstant / Alesar",
+        "desc": "Proyecto académico de pedidos anticipados. Código privado."
       },
       {
-        title: "Persona 5 Typography Playground",
-        desc: "Custom typeface exploration tool for Ransom and Solid font systems."
+        "title": "ManglarLab",
+        "desc": "Prototipo ESP32 con sensores y panel web."
       },
       {
-        title: "Modern Web App Suite",
-        desc: "High-performance responsive web applications crafted with clean code architecture."
+        "title": "Proyecto Integrador",
+        "desc": "Arquitectura y documentación del Equipo 09."
       }
     ]
   },
   {
-    name: "SKILLS",
-    description: "View Technical Abilities & Stack",
-    rotation: -12,
-    zIndex: 2,
-    offsetX: -65,
-    offsetY: 30,
-    fontSize: "4.55rem",
-    bannerScaleX: 0.96,
-    bannerScaleY: 3.05,
-    tag: "ABILITIES & PROFICIENCY",
-    summary: "Modern frontend technologies, system design, and AI workflows",
-    cards: [
+    "name": "SKILLS",
+    "description": "Tecnologías presentes en mis proyectos",
+    "rotation": -12,
+    "zIndex": 2,
+    "offsetX": -65,
+    "offsetY": 30,
+    "fontSize": "4.55rem",
+    "bannerScaleX": 0.96,
+    "bannerScaleY": 3.05,
+    "tag": "TECNOLOGÍAS",
+    "summary": "Herramientas utilizadas en proyectos académicos y colaborativos",
+    "cards": [
       {
-        title: "Modern Frontend Core",
-        desc: "TypeScript, JavaScript (ES6+), HTML5 Semantic Architecture, Native CSS3 (Flexbox/Grid/Animations)."
+        "title": "Web",
+        "desc": "HTML, CSS, JavaScript, React y Next.js."
       },
       {
-        title: "Component Systems",
-        desc: "React, Next.js App Router, Vue.js, Tailwind CSS v4, Headless UI, Material Design 3 tokens."
+        "title": "Backend",
+        "desc": "Node.js, Express, SQLite y JSON."
       },
       {
-        title: "Performance & Audio",
-        desc: "Web Audio API latency mitigation, 60fps WAAPI & CSS Hardware Accelerated pipelines."
+        "title": "Datos",
+        "desc": "Python y CatBoost en prototipos experimentales."
       },
       {
-        title: "AI Integration & Dev Tools",
-        desc: "Frontier LLM integrations, Prompt Engineering, Agentic coding workflows, Git automation."
+        "title": "Hardware",
+        "desc": "ESP32, Arduino/C++, Wi-Fi, LoRa y sensores."
       }
     ]
   },
   {
-    name: "ABOUT",
-    description: "Developer Profile & Philosophy",
-    rotation: -4,
-    zIndex: 3,
-    offsetX: -80,
-    offsetY: 35,
-    fontSize: "4.85rem",
-    bannerScaleX: 1.02,
-    bannerScaleY: 3.25,
-    tag: "PROFILE & JOURNEY",
-    summary: "Frontend web designer & developer dedicated to immersive web experiences",
-    cards: [
+    "name": "ABOUT",
+    "description": "Conoce a Lightning",
+    "rotation": -4,
+    "zIndex": 3,
+    "offsetX": -80,
+    "offsetY": 35,
+    "fontSize": "4.85rem",
+    "bannerScaleX": 1.02,
+    "bannerScaleY": 3.25,
+    "tag": "LIGHTNING",
+    "summary": "Integración de hardware y software",
+    "cards": [
       {
-        title: "Design Philosophy",
-        desc: "Belief in high-fidelity micro-interactions, bold visual identity, and accessible engineering."
+        "title": "Mi enfoque",
+        "desc": "Conectar sensores, software y datos con problemas concretos."
       },
       {
-        title: "Inspiration",
-        desc: "Persona 3 Reload & Atlus design systems: dynamic angled layouts, typographic hierarchy, and responsive fluid motion."
+        "title": "Proyectos",
+        "desc": "Trabajo académico y colaborativo en la UPCH."
       },
       {
-        title: "Developer Identity",
-        desc: "Ilham Ziqri: Frontend specialist crafting web interfaces that feel alive, intuitive, and memorable."
+        "title": "Siguiente paso",
+        "desc": "Busco oportunidades en tecnología en Lima, Perú."
       }
     ]
   },
   {
-    name: "CONTACT",
-    description: "Initiate Communication",
-    rotation: 5,
-    zIndex: 4,
-    offsetX: -85,
-    offsetY: 40,
-    fontSize: "4.65rem",
-    bannerScaleX: 1.04,
-    bannerScaleY: 3.2,
-    tag: "COMMUNICATION CHANNELS",
-    summary: "Available for collaboration, freelance inquiries, and frontend opportunities",
-    cards: [
+    "name": "CONTACT",
+    "description": "Mi perfil y mis aportes en GitHub",
+    "rotation": 5,
+    "zIndex": 4,
+    "offsetX": -85,
+    "offsetY": 40,
+    "fontSize": "4.65rem",
+    "bannerScaleX": 1.04,
+    "bannerScaleY": 3.2,
+    "tag": "CONECTEMOS",
+    "summary": "Abierto a oportunidades en tecnología en Lima, Perú",
+    "cards": [
       {
-        title: "Direct Mail",
-        desc: "aiosssml@gmail.com: Priority channel for direct communication and collaborations."
+        "title": "GitHub",
+        "desc": "github.com/LightningMat"
       },
       {
-        title: "GitHub Repository",
-        desc: "github.com/Aiosssss: Explore active source code, repos, and open-source experiments."
+        "title": "Aporte documentado",
+        "desc": "PR #7 de YakuToring: integración de laboratorio, física y agente local."
       }
     ]
   }
@@ -127,92 +127,149 @@ const options = [
 
 const slinkData = [
   {
-    numeral: "I",
-    title: "P3R PORTFOLIO",
-    subtitle: "Persona 3 Reload UI & Web Audio Engine",
-    url: "#"
+    "numeral": "I",
+    "title": "YAKUTORING",
+    "subtitle": "Software, IoT y análisis experimental",
+    "url": "https://github.com/Marco404-Dev/YakuToring"
   },
   {
-    numeral: "II",
-    title: "PERSONA 5 PORTO",
-    subtitle: "Phantom Thieves Comic Showcase",
-    url: "../porto-persona/index.html"
+    "numeral": "II",
+    "title": "ALINSTANT / ALESAR",
+    "subtitle": "Pedidos anticipados · Ficha pública · Código privado",
+    "url": "https://github.com/LightningMat/AlInstant-Alesar"
   },
   {
-    numeral: "III",
-    title: "P5 FONT GENERATOR",
-    subtitle: "Ransom Cutout Typography Tool",
-    url: "../persona5-font/index.html"
+    "numeral": "III",
+    "title": "MANGLARLAB",
+    "subtitle": "ESP32, sensores y panel web · Integración hardware / software",
+    "url": "https://github.com/LightningMat/Grupo6_FDD"
   },
   {
-    numeral: "IV",
-    title: "AIOS UTBK PLATFORM",
-    subtitle: "Neumorphic SNBT Exam Simulator",
-    url: "../aios-app/index.html"
-  },
-  {
-    numeral: "V",
-    title: "CREATIX AGENCY",
-    subtitle: "High-Performance Modern Web Platform",
-    url: "../web-app/index.html"
+    "numeral": "IV",
+    "title": "PROYECTO INTEGRADOR",
+    "subtitle": "YakuToring · Arquitectura y evidencia del Equipo 09",
+    "url": "https://github.com/Marco404-Dev/PI_Equipo_09"
   }
 ];
 
 const skillTabsList = [
-  { id: "frontend", code: "01", label: "FRONTEND" },
-  { id: "backend", code: "02", label: "BACKEND" },
-  { id: "ai", code: "03", label: "AI & ML" },
-  { id: "languages", code: "04", label: "LANGUAGES" }
+  {
+    "id": "frontend",
+    "code": "01",
+    "label": "WEB"
+  },
+  {
+    "id": "backend",
+    "code": "02",
+    "label": "BACKEND"
+  },
+  {
+    "id": "ai",
+    "code": "03",
+    "label": "DATOS / ML"
+  },
+  {
+    "id": "hardware",
+    "code": "04",
+    "label": "HARDWARE"
+  }
 ];
 
 const skillGroupsData = [
   {
-    id: "frontend",
-    title: "FRONTEND & WEB ENGINEERING",
-    code: "01",
-    skills: [
-      { name: "JavaScript / TypeScript", level: 92 },
-      { name: "React · Next.js · Vue 3", level: 88 },
-      { name: "HTML5 · Modern CSS3 · Tailwind", level: 95 },
-      { name: "SvelteKit · State Management", level: 84 },
-      { name: "WebGL · Three.js · Canvas", level: 80 },
-      { name: "UI/UX Design · Figma Systems", level: 86 }
+    "id": "frontend",
+    "title": "APLICACIONES WEB",
+    "code": "01",
+    "skills": [
+      {
+        "name": "HTML · CSS",
+        "level": 100
+      },
+      {
+        "name": "JavaScript",
+        "level": 100
+      },
+      {
+        "name": "React",
+        "level": 100
+      },
+      {
+        "name": "Next.js",
+        "level": 100
+      }
     ]
   },
   {
-    id: "backend",
-    title: "BACKEND & CLOUD ARCHITECTURE",
-    code: "02",
-    skills: [
-      { name: "Node.js · Express · REST APIs", level: 85 },
-      { name: "Python · FastAPI · Django", level: 82 },
-      { name: "SQL · PostgreSQL · Supabase", level: 80 },
-      { name: "Docker · CI/CD · Cloud Hosting", level: 76 },
-      { name: "Git · GitHub · Workflows", level: 90 },
-      { name: "WebSockets & Realtime Systems", level: 78 }
+    "id": "backend",
+    "title": "BACKEND E INTEGRACIÓN",
+    "code": "02",
+    "skills": [
+      {
+        "name": "Node.js · Express",
+        "level": 100
+      },
+      {
+        "name": "SQLite",
+        "level": 100
+      },
+      {
+        "name": "JSON · APIs",
+        "level": 100
+      },
+      {
+        "name": "Git · GitHub",
+        "level": 100
+      }
     ]
   },
   {
-    id: "ai",
-    title: "AI & MACHINE LEARNING",
-    code: "03",
-    skills: [
-      { name: "Prompt Engineering & Agent Swarms", level: 90 },
-      { name: "TensorFlow / PyTorch · Neural Nets", level: 82 },
-      { name: "NLP & LLM API Integrations", level: 85 },
-      { name: "Computer Vision · MediaPipe", level: 80 },
-      { name: "Vector DB & RAG Architecture", level: 84 }
+    "id": "ai",
+    "title": "DATOS Y MODELOS EXPERIMENTALES",
+    "code": "03",
+    "skills": [
+      {
+        "name": "Python",
+        "level": 100
+      },
+      {
+        "name": "CatBoost",
+        "level": 100
+      },
+      {
+        "name": "Análisis de lecturas",
+        "level": 100
+      },
+      {
+        "name": "Integración de modelos",
+        "level": 100
+      }
     ]
   },
   {
-    id: "languages",
-    title: "LANGUAGE PROFICIENCY",
-    code: "04",
-    skills: [
-      { name: "Bahasa Indonesia (Native / Fluent)", level: 100 },
-      { name: "English (Professional Working Proficiency)", level: 86 },
-      { name: "English (Technical & Documentation)", level: 90 },
-      { name: "English (Spoken & Conversational)", level: 82 }
+    "id": "hardware",
+    "title": "HARDWARE Y CONECTIVIDAD",
+    "code": "04",
+    "skills": [
+      {
+        "name": "ESP32",
+        "level": 100
+      },
+      {
+        "name": "Arduino / C++",
+        "level": 100
+      },
+      {
+        "name": "Sensores",
+        "level": 100
+      },
+      {
+        "name": "Wi-Fi · LoRa",
+        "level": 100
+      },
+      {
+        "name": "Comunicación serial",
+        "level": 100
+      }
     ]
   }
 ];
@@ -276,7 +333,7 @@ const aboutBackBtn = document.getElementById("about-back-btn");
 const contactPage = document.getElementById("contact-page");
 const contactBgVideo = document.getElementById("contact-bg-video");
 const contactBackBtn = document.getElementById("contact-back-btn");
-const contactMailRows = document.querySelectorAll(".p3r-mail-row");
+const contactMailRows = document.querySelectorAll("a.p3r-mail-row");
 
 // DOM Elements: Loading Screen
 const loadingScreen = document.getElementById("loading-screen");
@@ -933,7 +990,7 @@ function confirmSlinkSelection() {
   if (item && item.url && item.url !== "#") {
     playSFX();
     setTimeout(() => {
-      window.location.href = item.url;
+      window.open(item.url, '_blank', 'noopener,noreferrer');
     }, 200);
   } else {
     playSFX();
@@ -1055,8 +1112,8 @@ function renderSkillStats(category = "frontend") {
             </div>
           </div>
           <div class="p3r-stat-lv">
-            <span class="p3r-stat-lv-prefix">LV</span>
-            <span class="p3r-stat-lv-val">${skill.level}</span>
+            <span class="p3r-stat-lv-prefix">EN</span>
+            <span class="p3r-stat-lv-val">PROYECTOS</span>
           </div>
         </div>
       `;
@@ -1597,16 +1654,7 @@ window.triggerContactPhoneAnimation = triggerContactPhoneAnimation;
 window.playWavyCircleTransition = playWavyCircleTransition;
 
 // URL Navigation Shortcuts & Responsive Init
-if (window.innerWidth < 1024) {
-  // Mobile / Small screen mode: cleanly dismiss loading HUD and exit immediately
-  if (loadingScreen) loadingScreen.style.display = "none";
-  window.addEventListener("resize", () => {
-    if (window.innerWidth >= 1024 && !isStarted) {
-      loadAudioBuffers();
-      startLoadingSequence();
-    }
-  }, { once: true });
-} else if (urlParams.get("page") === "project") {
+if (urlParams.get("page") === "project") {
   if (loadingScreen) loadingScreen.style.display = "none";
   isStarted = true;
   isLoaded = true;
