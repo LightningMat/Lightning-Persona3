@@ -92,11 +92,11 @@ const options = [
       },
       {
         "title": "Proyectos",
-        "desc": "Trabajo académico y colaborativo en la UPCH."
+        "desc": "Prototipos, documentación y aportes en equipo."
       },
       {
-        "title": "Siguiente paso",
-        "desc": "Busco oportunidades en tecnología en Lima, Perú."
+        "title": "Explorar",
+        "desc": "Código, experimentos e ideas en construcción."
       }
     ]
   },
@@ -111,7 +111,7 @@ const options = [
     "bannerScaleX": 1.04,
     "bannerScaleY": 3.2,
     "tag": "CONECTEMOS",
-    "summary": "Abierto a oportunidades en tecnología en Lima, Perú",
+    "summary": "Proyectos, código y aportes públicos de Lightning",
     "cards": [
       {
         "title": "GitHub",
