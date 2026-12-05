@@ -11,7 +11,11 @@ Portafolio de Lightning adaptado directamente de [Aiosssss/porto-persona3](https
 - [ManglarLab](https://github.com/LightningMat/Grupo6_FDD)
 - [Proyecto Integrador](https://github.com/Marco404-Dev/PI_Equipo_09)
 
-Las tecnologías se muestran como herramientas presentes en los proyectos, sin porcentajes de dominio inventados. Los proyectos son académicos y colaborativos.
+El stack reúne web, sistemas, redes, nube, datos e IoT. Se distingue entre herramientas de proyectos, práctica de laboratorio, conocimientos básicos y formación en curso. La sección LOGROS reúne cinco certificaciones sin datos personales ni enlaces a perfiles de credenciales.
+
+## Sonido
+
+El control **SONIDO OFF / ON** activa los efectos originales de entrada, navegación y regreso. El volumen se ajusta con el deslizador. Cada visita comienza en silencio y recuerda el volumen elegido. Los fondos de vídeo permanecen silenciados.
 
 ## Procedencia visual
 

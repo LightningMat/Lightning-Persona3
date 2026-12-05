@@ -40,3 +40,24 @@
  .slink-bottom-hud{bottom:12vh;right:6vw;transform:scale(.8);transform-origin:right bottom}.p3r-contact-bottom-hud{bottom:12vh}
 }
 @media(prefers-reduced-motion:reduce){.option-item,.menu-profile-header{animation-duration:.01ms!important;animation-delay:0ms!important}.slink-card{animation-duration:.01ms!important;animation-delay:0ms!important}}
+
+/* Unified stack: context labels instead of proficiency meters. */
+.p3r-skill-tabs{max-width:88vw;flex-shrink:0;gap:10px}
+.p3r-skill-tab{padding:7px 14px}.p3r-skill-tab:focus-visible{outline:2px solid white;outline-offset:4px}
+.p3r-skill-left-column{height:calc(100dvh - 140px);min-height:0}
+.p3r-skills-container{flex:1;min-height:0;max-height:none;padding:0 16px 24px 8px}
+.p3r-stat-name-col{width:auto;min-width:0;flex:1;flex-shrink:1;overflow:visible}
+.p3r-stat-name{white-space:normal;text-overflow:clip;font-size:1rem;line-height:1.5}
+.p3r-stat-row{gap:22px;min-height:64px;height:auto;padding:14px 22px}
+.lightning-skill-context{display:block;transform:skewX(14deg);font:700 13px/1.5 var(--font-poppins),sans-serif;color:#7de6fd;flex:0 0 142px;text-align:right}
+.lightning-skill-note{font:400 16px/1.6 var(--font-poppins),sans-serif;color:#c5e8f5;margin:0 0 18px;max-width:800px}
+.lightning-audio-controls{position:fixed;z-index:600;right:28px;bottom:100px;display:flex;align-items:center;gap:10px;background:#001233ed;border:1px solid #65e5ff80;padding:8px 12px;color:#c7f6ff;font:600 13px/1.4 var(--font-poppins),sans-serif;box-shadow:4px 4px 0 #0006}
+.lightning-audio-controls button{border:0;border-right:1px solid #65e5ff80;background:transparent;color:white;font:700 14px/1.5 var(--font-poppins),sans-serif;padding:3px 10px 3px 0;cursor:pointer;min-width:108px}
+.lightning-audio-controls button[aria-pressed=true]{color:#7de6fd}.lightning-audio-controls input{width:70px;accent-color:#6ce8ff;cursor:pointer}
+.lightning-audio-controls :focus-visible{outline:2px solid #7de6fd;outline-offset:3px}
+@media(max-width:1023px){.p3r-skill-left-column{height:calc(100dvh - 165px)}.p3r-skills-container{max-height:none}.lightning-audio-controls{right:15px;bottom:65px}}
+@media(max-width:600px){
+ .p3r-skill-left-column{height:calc(100dvh - 185px)}.p3r-skill-tabs{gap:7px;margin-bottom:14px}.p3r-skill-tab{padding:5px 8px}.p3r-tab-label{font-size:14px}.p3r-tab-tag{font-size:12px}
+ .p3r-skills-container{max-height:none;padding-right:12px}.p3r-stat-row{gap:8px;flex-wrap:wrap;padding:12px 16px}.p3r-stat-name-col{flex-basis:100%}.p3r-stat-name{font-size:16px}.lightning-skill-context{flex:0 0 auto;text-align:left;font-size:13px}.lightning-skill-note{font-size:14px;margin-bottom:12px}
+ .p3r-group-title{font-size:16px;white-space:normal}.lightning-audio-controls{right:12px;bottom:60px;padding:5px 8px;gap:8px}.lightning-audio-controls label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lightning-audio-controls input{width:65px}.lightning-audio-controls button{font-size:13px;min-width:100px}
+}

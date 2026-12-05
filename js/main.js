@@ -44,7 +44,7 @@ const options = [
   },
   {
     "name": "SKILLS",
-    "description": "Tecnologías presentes en mis proyectos",
+    "description": "Herramientas, laboratorios y certificaciones",
     "rotation": -12,
     "zIndex": 2,
     "offsetX": -65,
@@ -53,7 +53,7 @@ const options = [
     "bannerScaleX": 0.96,
     "bannerScaleY": 3.05,
     "tag": "TECNOLOGÍAS",
-    "summary": "Herramientas utilizadas en proyectos académicos y colaborativos",
+    "summary": "Web, sistemas, redes, nube, datos e IoT",
     "cards": [
       {
         "title": "Web",
@@ -159,118 +159,228 @@ const skillTabsList = [
     "label": "WEB"
   },
   {
-    "id": "backend",
+    "id": "systems",
     "code": "02",
-    "label": "BACKEND"
+    "label": "SISTEMAS"
+  },
+  {
+    "id": "networks",
+    "code": "03",
+    "label": "REDES"
+  },
+  {
+    "id": "cloud",
+    "code": "04",
+    "label": "NUBE"
   },
   {
     "id": "ai",
-    "code": "03",
-    "label": "DATOS / ML"
+    "code": "05",
+    "label": "DATOS"
   },
   {
     "id": "hardware",
-    "code": "04",
-    "label": "HARDWARE"
+    "code": "06",
+    "label": "IoT"
+  },
+  {
+    "id": "certs",
+    "code": "07",
+    "label": "LOGROS"
   }
 ];
 
 const skillGroupsData = [
   {
     "id": "frontend",
-    "title": "APLICACIONES WEB",
-    "code": "01",
+    "label": "WEB",
+    "title": "APLICACIONES E INTEGRACIÓN",
+    "note": "Tecnologías presentes en los proyectos del portafolio.",
     "skills": [
       {
         "name": "HTML · CSS",
-        "level": 100
+        "context": "PROYECTOS"
       },
       {
-        "name": "JavaScript",
-        "level": 100
-      },
-      {
-        "name": "React",
-        "level": 100
+        "name": "JavaScript · React",
+        "context": "PROYECTOS"
       },
       {
         "name": "Next.js",
-        "level": 100
-      }
-    ]
-  },
-  {
-    "id": "backend",
-    "title": "BACKEND E INTEGRACIÓN",
-    "code": "02",
-    "skills": [
+        "context": "PROYECTOS"
+      },
       {
         "name": "Node.js · Express",
-        "level": 100
+        "context": "PROYECTOS"
       },
       {
-        "name": "SQLite",
-        "level": 100
-      },
-      {
-        "name": "JSON · APIs",
-        "level": 100
-      },
-      {
-        "name": "Git · GitHub",
-        "level": 100
+        "name": "APIs · JSON · SQLite",
+        "context": "PROYECTOS"
       }
-    ]
+    ],
+    "code": "01"
+  },
+  {
+    "id": "systems",
+    "label": "SISTEMAS",
+    "title": "SISTEMAS Y HERRAMIENTAS",
+    "note": "Instalación, configuración, diagnóstico y documentación técnica.",
+    "skills": [
+      {
+        "name": "Windows · Linux",
+        "context": "PRÁCTICA"
+      },
+      {
+        "name": "Soporte de hardware y software",
+        "context": "PRÁCTICA"
+      },
+      {
+        "name": "Git · GitHub · Docker",
+        "context": "HERRAMIENTAS"
+      },
+      {
+        "name": "Documentación de procedimientos",
+        "context": "PRÁCTICA"
+      },
+      {
+        "name": "Fundamentos de ciberseguridad",
+        "context": "FORMACIÓN"
+      }
+    ],
+    "code": "02"
+  },
+  {
+    "id": "networks",
+    "label": "REDES",
+    "title": "REDES Y LABORATORIO",
+    "note": "Configuración y pruebas de conectividad en entornos de laboratorio.",
+    "skills": [
+      {
+        "name": "TCP/IP · IPv4",
+        "context": "LABORATORIO"
+      },
+      {
+        "name": "VLAN · DHCP",
+        "context": "LABORATORIO"
+      },
+      {
+        "name": "Switching · routing",
+        "context": "BÁSICO"
+      },
+      {
+        "name": "Cisco Packet Tracer · GNS3",
+        "context": "LABORATORIO"
+      },
+      {
+        "name": "CCNA",
+        "context": "EN CURSO"
+      }
+    ],
+    "code": "03"
+  },
+  {
+    "id": "cloud",
+    "label": "NUBE",
+    "title": "CLOUD Y ENTORNOS DE PRÁCTICA",
+    "note": "Fundamentos de nube y aprendizaje mediante laboratorios y simulaciones.",
+    "skills": [
+      {
+        "name": "AWS",
+        "context": "LABORATORIOS"
+      },
+      {
+        "name": "Oracle Cloud Infrastructure",
+        "context": "FUNDAMENTOS"
+      },
+      {
+        "name": "Google Cloud Platform",
+        "context": "EN CURSO"
+      },
+      {
+        "name": "AWS Skill Builder",
+        "context": "LABORATORIOS"
+      }
+    ],
+    "code": "04"
   },
   {
     "id": "ai",
-    "title": "DATOS Y MODELOS EXPERIMENTALES",
-    "code": "03",
+    "label": "DATOS",
+    "title": "DATOS Y EXPERIMENTOS",
+    "note": "De las lecturas del sensor a las consultas y los modelos experimentales.",
     "skills": [
       {
         "name": "Python",
-        "level": 100
+        "context": "BÁSICO / PROYECTOS"
+      },
+      {
+        "name": "SQL · SQLite",
+        "context": "PRÁCTICA"
       },
       {
         "name": "CatBoost",
-        "level": 100
+        "context": "PROYECTOS"
       },
       {
-        "name": "Análisis de lecturas",
-        "level": 100
-      },
-      {
-        "name": "Integración de modelos",
-        "level": 100
+        "name": "Análisis de lecturas e integración de modelos",
+        "context": "PROYECTOS"
       }
-    ]
+    ],
+    "code": "05"
   },
   {
     "id": "hardware",
+    "label": "IoT",
     "title": "HARDWARE Y CONECTIVIDAD",
-    "code": "04",
+    "note": "Prototipos que unen sensores, comunicación y visualización.",
     "skills": [
       {
-        "name": "ESP32",
-        "level": 100
+        "name": "ESP32 · sensores",
+        "context": "PROYECTOS"
       },
       {
         "name": "Arduino / C++",
-        "level": 100
-      },
-      {
-        "name": "Sensores",
-        "level": 100
+        "context": "BÁSICO / PROYECTOS"
       },
       {
         "name": "Wi-Fi · LoRa",
-        "level": 100
+        "context": "PROYECTOS"
       },
       {
         "name": "Comunicación serial",
-        "level": 100
+        "context": "PROYECTOS"
       }
-    ]
+    ],
+    "code": "06"
+  },
+  {
+    "id": "certs",
+    "label": "LOGROS",
+    "title": "CERTIFICACIONES",
+    "note": "Nube y fundamentos de trabajo ágil.",
+    "skills": [
+      {
+        "name": "Oracle Cloud Infrastructure Certified Foundations Associate",
+        "context": "ORACLE"
+      },
+      {
+        "name": "Oracle Multicloud Certified Foundations Associate",
+        "context": "ORACLE"
+      },
+      {
+        "name": "Oracle Cloud Infrastructure Certified Architect Associate",
+        "context": "ORACLE"
+      },
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "context": "AWS"
+      },
+      {
+        "name": "Scrum Foundation Professional Certificate",
+        "context": "SCRUM"
+      }
+    ],
+    "code": "07"
   }
 ];
 
@@ -304,7 +414,7 @@ const modalTitle = document.getElementById("modal-title");
 const modalSummary = document.getElementById("modal-summary");
 const modalCardsContainer = document.getElementById("modal-cards-container");
 const modalCloseBtn = document.getElementById("modal-close-btn");
-const modalFooterCloseBtn = document.getElementById("modal-footer-close-btn");
+const modalFooterCloseBtn = document.getElementById("modal-footer-close");
 
 // DOM Elements: Project Screen (S.Link)
 const projectPage = document.getElementById("project-page");
@@ -344,6 +454,16 @@ const loadingPercent = document.getElementById("loading-percent");
 // 3. Low-Latency Audio Engine (Web Audio API + Audio Pools + HTML5 Fallbacks)
 // --------------------------------------------------------------------------
 let audioCtx = null;
+let audioMasterGain = null;
+let audioEnabled = false;
+let audioVolume = 0.55;
+const activeAudioSources = new Set();
+try {
+  const storedVolume = localStorage.getItem('lightning-audio-volume');
+  if (storedVolume !== null && Number.isFinite(Number(storedVolume))) {
+    audioVolume = Math.max(0, Math.min(1, Number(storedVolume)));
+  }
+} catch (_) {}
 let sfxAudioBuffer = null;
 let closeMenuAudioBuffer = null;
 let menuUtamaAudioBuffer = null;
@@ -360,10 +480,14 @@ let hasMenuUtamaSFXPlayed = false;
 let experienceEntryTime = 0;
 
 function getAudioContext() {
+  if (!audioEnabled) return null;
   if (!audioCtx) {
     const AudioContextClass = window.AudioContext || window.webkitAudioContext;
     if (AudioContextClass) {
       audioCtx = new AudioContextClass({ latencyHint: "interactive" });
+      audioMasterGain = audioCtx.createGain();
+      audioMasterGain.gain.value = audioVolume;
+      audioMasterGain.connect(audioCtx.destination);
     }
   }
   if (audioCtx && audioCtx.state === "suspended") {
@@ -392,6 +516,7 @@ for (let i = 0; i < 2; i++) {
 
 // Background buffer decoding for instantaneous hardware playback
 async function loadAudioBuffers() {
+  if (!audioEnabled) return;
   try {
     const [navRes, closeRes, menuRes] = await Promise.all([
       fetch("sfx/navigation.wav"),
@@ -429,6 +554,7 @@ function playAudioChannel({
   volume = 0.6,
   onPlaySuccess
 }) {
+  if (!audioEnabled) return false;
   const ctx = getAudioContext();
   if (ctx && ctx.state === "running" && buffer) {
     try {
@@ -437,7 +563,9 @@ function playAudioChannel({
       gainNode.gain.value = volume;
       source.buffer = buffer;
       source.connect(gainNode);
-      gainNode.connect(ctx.destination);
+      gainNode.connect(audioMasterGain);
+      activeAudioSources.add(source);
+      source.onended = () => activeAudioSources.delete(source);
       source.start(0);
       if (onPlaySuccess) onPlaySuccess();
       return true;
@@ -448,7 +576,8 @@ function playAudioChannel({
   if (staticEl) {
     try {
       staticEl.currentTime = 0;
-      staticEl.volume = volume;
+      staticEl.muted = false;
+      staticEl.volume = volume * audioVolume;
       const p = staticEl.play();
       if (p !== undefined) {
         p.then(() => { if (onPlaySuccess) onPlaySuccess(); }).catch(() => {});
@@ -462,7 +591,8 @@ function playAudioChannel({
       const idx = getPoolIdx();
       const sound = pool[idx];
       sound.currentTime = 0;
-      sound.volume = volume;
+      sound.muted = false;
+      sound.volume = volume * audioVolume;
       const sp = sound.play();
       if (sp !== undefined) {
         sp.then(() => { if (onPlaySuccess) onPlaySuccess(); }).catch(() => {});
@@ -517,6 +647,7 @@ async function playMenuUtamaSFX() {
 
 // Early Audio Unlocker on First User Gesture
 async function unlockAudioEngine() {
+  if (!audioEnabled) return;
   const ctx = getAudioContext();
   if (ctx) {
     if (ctx.state !== "running") {
@@ -543,6 +674,51 @@ async function unlockAudioEngine() {
 ["pointerdown", "mousedown", "touchstart", "touchend", "click", "keydown", "focus"].forEach((evt) => {
   window.addEventListener(evt, unlockAudioEngine, { capture: true, passive: true });
 });
+
+
+const audioToggle = document.getElementById('lightning-audio-toggle');
+const audioSlider = document.getElementById('lightning-audio-volume');
+function updateAudioControls() {
+  if (audioMasterGain) audioMasterGain.gain.value = audioEnabled ? audioVolume : 0;
+  if (audioToggle) {
+    audioToggle.setAttribute('aria-pressed', String(audioEnabled));
+    audioToggle.setAttribute('aria-label', audioEnabled ? 'Silenciar sonido' : 'Activar sonido');
+    audioToggle.textContent = audioEnabled ? 'SONIDO ON' : 'SONIDO OFF';
+  }
+  if (audioSlider) {
+    audioSlider.value = String(Math.round(audioVolume * 100));
+    audioSlider.setAttribute('aria-valuetext', Math.round(audioVolume * 100) + '%');
+  }
+}
+function stopPortfolioAudio() {
+  for (const source of activeAudioSources) { try { source.stop(); } catch (_) {} }
+  activeAudioSources.clear();
+  [...document.querySelectorAll('audio'), ...sfxAudioPool, ...closeMenuAudioPool, ...menuUtamaAudioPool].forEach(audio => {
+    audio.pause();
+    audio.currentTime = 0;
+    audio.muted = true;
+  });
+}
+if (audioToggle) audioToggle.addEventListener('click', event => {
+  event.stopPropagation();
+  audioEnabled = !audioEnabled;
+  updateAudioControls();
+  if (audioEnabled) {
+    getAudioContext();
+    loadAudioBuffers();
+    if (!hasMenuUtamaSFXPlayed) playMenuUtamaSFX();
+    else playSFX();
+  } else stopPortfolioAudio();
+});
+if (audioSlider) audioSlider.addEventListener('input', () => {
+  audioVolume = Number(audioSlider.value) / 100;
+  [...document.querySelectorAll('audio'), ...sfxAudioPool, ...closeMenuAudioPool, ...menuUtamaAudioPool].forEach(audio => {
+    audio.volume = audioVolume;
+  });
+  updateAudioControls();
+  try { localStorage.setItem('lightning-audio-volume', String(audioVolume)); } catch (_) {}
+});
+updateAudioControls();
 
 // --------------------------------------------------------------------------
 // 4. Main Menu SVG Dynamic Mask Inversion Engine
@@ -1106,15 +1282,7 @@ function renderSkillStats(category = "frontend") {
           <div class="p3r-stat-name-col">
             <span class="p3r-stat-name">${skill.name}</span>
           </div>
-          <div class="p3r-stat-bar-track">
-            <div class="p3r-stat-bar-fill" data-v="${skill.level}" style="width: ${skill.level}%;">
-              <div class="p3r-stat-bar-tip" aria-hidden="true"></div>
-            </div>
-          </div>
-          <div class="p3r-stat-lv">
-            <span class="p3r-stat-lv-prefix">EN</span>
-            <span class="p3r-stat-lv-val">PROYECTOS</span>
-          </div>
+          <span class="lightning-skill-context">${skill.context}</span>
         </div>
       `;
     });
@@ -1124,6 +1292,7 @@ function renderSkillStats(category = "frontend") {
         <h3 class="p3r-group-title">${group.title}</h3>
         <div class="p3r-group-line"></div>
       </div>
+      <p class="lightning-skill-note">${group.note}</p>
       <div class="p3r-skill-rows-list">
         ${rowsHTML}
       </div>
@@ -1537,6 +1706,7 @@ if (contactMailRows && contactMailRows.length > 0) {
 
 // Keyboard Router
 document.addEventListener("keydown", (e) => {
+  if (e.target.closest?.(".lightning-audio-controls")) return;
   if (!isStarted) {
     if (isLoaded || e.key === "Enter" || e.key === " ") {
       enterExperience();

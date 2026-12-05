@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap"></noscript>
   <link rel="stylesheet" href="css/style.css?v=lightning3">
-  <link rel="stylesheet" href="css/lightning.css?v=4">
+  <link rel="stylesheet" href="css/lightning.css?v=5">
 </head>
 <body>
   <!-- Mobile / Small Screen Notification -->
@@ -294,7 +294,7 @@
                 Soy <strong>Lightning</strong>. Este es mi espacio para construir, experimentar y compartir proyectos que conectan <strong>hardware, software y datos</strong>.
               </p>
               <p class="p3r-about-p">
-                Del sensor a la interfaz: aquí encontrarás prototipos de IoT, aplicaciones web y trabajo colaborativo. Cada proyecto enlaza a su código o a una ficha pública para explorar cómo funciona.
+                Del sensor a la interfaz: aquí encontrarás prototipos de IoT, aplicaciones web y trabajo colaborativo. También exploro sistemas, redes y nube mediante laboratorios. En SKILLS encontrarás las herramientas y certificaciones que acompañan estos proyectos.
               </p>
             </div>
 
@@ -479,7 +479,12 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=lightning4" defer></script>
+  <div class="lightning-audio-controls" role="group" aria-label="Sonido del portafolio">
+    <button id="lightning-audio-toggle" type="button" aria-pressed="false" aria-label="Activar sonido">SONIDO OFF</button>
+    <label for="lightning-audio-volume">Volumen</label>
+    <input id="lightning-audio-volume" type="range" min="0" max="100" value="55" step="5" aria-label="Volumen del sonido">
+  </div>
+  <script src="js/main.js?v=lightning5" defer></script>
   <nav class="lightning-mobile-nav" aria-label="Secciones"><a href="?page=project">PROJECT</a><a href="?page=skills">SKILLS</a><a href="?page=about">ABOUT</a><a href="?page=contact">CONTACT</a></nav>
   <a class="template-credit" href="https://github.com/Aiosssss/porto-persona3" target="_blank" rel="noopener noreferrer">Plantilla: Aiosssss / porto-persona3</a>
   <noscript><a class="noscript-profile" href="https://github.com/LightningMat">Ver los proyectos de Lightning en GitHub</a></noscript>
